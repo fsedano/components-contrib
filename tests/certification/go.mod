@@ -1,8 +1,6 @@
 module github.com/dapr/components-contrib/tests/certification
 
-go 1.24.6
-
-toolchain go1.24.7
+go 1.25
 
 require (
 	cloud.google.com/go/pubsub v1.49.0
@@ -12,7 +10,7 @@ require (
 	github.com/a8m/documentdb v1.3.0
 	github.com/apache/dubbo-go-hessian2 v1.11.5
 	github.com/apache/pulsar-client-go v0.14.0
-	github.com/apache/thrift v0.13.0
+	github.com/apache/thrift v0.24.0
 	github.com/aws/aws-sdk-go v1.55.6
 	github.com/camunda/zeebe/clients/go/v8 v8.2.12
 	github.com/cenkalti/backoff v2.2.1+incompatible
